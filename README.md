@@ -75,7 +75,8 @@
 | Project | Domain | Architecture & Highlights |
 | :--- | :--- | :--- |
 | **[Hexagon](https://github.com/huseyinfest/hexagon)** | Industrial AI & Robotics | Real-time conveyor-belt defect detection using **OpenCV / YOLO** with automated physical rejection actuators. |
-| **Web-Based FPV Drone Simulator (`rcGame`)** | 3D Simulation & Hardware | Real-time flight physics and **WebSocket / Serial** bridge translating physical **Deneyap Kart & Arduino** RC inputs into a 3D browser environment. |
+| **[RCGameDeneyapKart](https://github.com/huseyinfest/RCGameDeneyapKart)** | 3D Simulation & Hardware | Hardware-interfaced RC drone simulation bridging **Deneyap Kart** controller inputs with real-time 3D/WebSocket movement. |
+| **[TelemetryDeneyapKart](https://github.com/huseyinfest/TelemetryDeneyapKart)** | Embedded & Telemetry | Real-time sensor and system telemetry pipeline built on **Deneyap Kart**. |
 | **Zero-Trust Home & Zero-Incident AI** | Edge-AI & Security | Multi-sensor anomaly detection on **Arduino / Deneyap Kart** paired with **Arch Linux** edge nodes. |
 | **[realtimeobjectdetection-arduino-deneyapkart](https://github.com/huseyinfest/realtimeobjectdetection-arduino-deneyapkart)** | Computer Vision & IoT | Low-latency vision inference pipeline triggering hardware actions over serial communication. |
 | **[akilliev](https://github.com/huseyinfest/akilliev)** | IoT Automation | Modular sensor telemetry, MQTT automation workflows, and web-based device control. |
