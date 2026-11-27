@@ -1,26 +1,35 @@
 <div align="center">
 
-# Hi, I'm Huseyin Eren 👋
+<!-- Header Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=180&section=header&text=Huseyin%20Eren&fontSize=46&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Robotics%20%26%20AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Embedded%20%26%20Linux%20Systems&descAlignY=60&descSize=16&descColor=E2E8F0" width="100%" alt="Header Banner" />
 
-<a href="https://huseyineren.tech">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=Robotics+%E2%80%A2+AI+%E2%80%A2+Embedded+Systems+%E2%80%A2+Cybersecurity+%E2%80%A2+3D+Web+Simulations" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://huseyineren.tech"><img src="https://img.shields.io/badge/Portfolio-huseyineren.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="mailto:contact@huseyineren.tech"><img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/huseyineren-ai"><img src="https://img.shields.io/badge/LinkedIn-huseyineren--ai-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<!-- Social & Portfolio Badges -->
+<p align="center">
+  <a href="https://huseyineren.tech">
+    <img src="https://img.shields.io/badge/Portfolio-huseyineren.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/huseyinfest">
+    <img src="https://img.shields.io/badge/LinkedIn-huseyinfest-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:contact@huseyineren.tech">
+    <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 🌍 About Me / Hakkımda
+## 👨‍💻 About Me / Hakkımda
 
-> **EN:** Robotics & AI student, software & hardware engineer, and open-source community builder. I bridge low-level embedded systems and Linux security with real-time computer vision and 3D web simulations.
+> **EN:** Final-year **Robotics & AI** student at **Trakya University** and **software & embedded hardware developer**. I build real-time computer vision pipelines, industrial automation systems, hardware-interfaced 3D simulations, and hardened **Arch Linux** environments.
 >
-> **TR:** Robotik ve Yapay Zekâ öğrencisi, yazılım-donanım geliştiricisi ve açık kaynak topluluk gönüllüsüyüm. Gömülü sistemler ve güvenli Linux mimarilerini bilgisayarla görü ve gerçek zamanlı 3D web simülasyonlarıyla birleştiriyorum.
+> **TR:** **Trakya Üniversitesi Robotik ve Yapay Zekâ** son sınıf öğrencisi, yazılım ve gömülü sistem geliştiricisiyim. Gerçek zamanlı bilgisayarla görü hatları, endüstriyel otomasyon projeleri, donanım bağlantılı 3D simülasyonlar ve güvenlik odaklı **Arch Linux** mimarileri geliştiriyorum.
+
+- 🔭 **Currently Building:** Industrial computer vision defect-rejection systems (**Hexagon**) & Edge-AI security nodes (**Zero-Trust Home / Zero-Incident**).
+- 🧠 **Core Focus:** Deep Learning (`PyTorch`, `YOLOv8`), Real-Time Computer Vision (`OpenCV`), Embedded Systems (`Arduino`, `Deneyap Kart`, `ESP32`), and Full-Stack Simulation (`TypeScript`, `React`, `Three.js`).
+- 🐧 **Daily Driver:** Dual-boot **Arch Linux** (Hyprland / KDE Plasma 6) & Windows, running local open-weight LLMs via **Ollama**.
+- 🌱 **Community & Leadership:** Technology instructor & volunteer with **DENEYAP**, **TÜBİTAK**, **Habitat**, **UNICEF**, and **TEKNOFEST** ecosystems.
 
 ---
 
@@ -28,70 +37,30 @@
 
 <div align="center">
 
-**Languages & Core**  
+**Languages & Frameworks**  
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
+![C#](https://img.shields.io/badge/C%23%20(.NET)-0D1117?style=for-the-badge&logo=dotnet&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=38BDF8)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8)
 ![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=38BDF8)
 
-**AI, Computer Vision & 3D Web**  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=818CF8)
+**AI, Computer Vision & Local LLMs**  
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=818CF8)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=818CF8)
-![Three.js](https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=818CF8)
-![WebSockets](https://img.shields.io/badge/WebSockets-0D1117?style=for-the-badge&logo=socketdotio&logoColor=818CF8)
+![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-0D1117?style=for-the-badge&logo=yolo&logoColor=818CF8)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=818CF8)
+![Ollama](https://img.shields.io/badge/Ollama%20LLMs-0D1117?style=for-the-badge&logo=ollama&logoColor=818CF8)
 
-**Embedded, IoT & OS**  
-![Arduino](https://img.shields.io/badge/Arduino-0D1117?style=for-the-badge&logo=arduino&logoColor=38BDF8)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0D1117?style=for-the-badge&logo=raspberrypi&logoColor=38BDF8)
-![ESP32/ESP8266](https://img.shields.io/badge/ESP32%2FESP8266-0D1117?style=for-the-badge&logo=espressif&logoColor=38BDF8)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-0D1117?style=for-the-badge&logo=archlinux&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=38BDF8)
+**Web, Real-Time & Cloud**  
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=38BDF8)
+![Three.js](https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=38BDF8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8)
+![WebSockets](https://img.shields.io/badge/WebSockets-0D1117?style=for-the-badge&logo=socketdotio&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
 
-</div>
-
----
-
-## 🚀 Featured Engineering Projects / Öne Çıkan Projeler
-
-| Project | Domain | Highlights & Repository |
-| :--- | :--- | :--- |
-| **Web-Based FPV Drone Simulator** | 3D Web & Hardware | Real-time flight dynamics and serial bridge to physical RC controller inputs using **Three.js**, **Node.js**, and **WebSockets**. |
-| **Zero-Trust Home & Zero-Incident AI** | Edge-AI & Security | Autonomous anomaly detection on **Deneyap Kart 1A** paired with hardened **Arch Linux** edge nodes. |
-| **Real-Time Object Detection** | Computer Vision | Low-latency vision inference triggering hardware actions — [`realtimeobjectdetection-arduino-deneyapkart`](https://github.com/huseyinfest/realtimeobjectdetection-arduino-deneyapkart) |
-| **Smart Home IoT Ecosystem** | IoT Automation | Modular sensor telemetry, MQTT automation workflows, and web control — [`akilliev`](https://github.com/huseyinfest/akilliev) |
-| **RFID & Telegram Access Node** | Security & IoT | RFID authentication gateway with real-time Telegram notifications — [`deneyapkartrfidtelegram`](https://github.com/huseyinfest/deneyapkartrfidtelegram) |
-
----
-
-## 📈 GitHub Stats & Activity
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=huseyinfest&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&border_color=1E293B&include_all_commits=true&count_private=true&hide=issues,contribs" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huseyinfest&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B&langs_count=8" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=huseyinfest&bg_color=0D1117&color=94A3B8&line=38BDF8&point=818CF8&area=true&area_color=1E293B&hide_border=true" width="100%" alt="Activity Graph" />
-
-</div>
-
----
-
-## 🎯 Future Goals / Gelecek Hedefleri
-
-* Master **cloud-native & serverless** architectures for scalable engineering systems.
-* Contribute actively to **AI-driven open-source** tools and robotics frameworks.
-* Publish technical **articles & talks** in both English and Turkish.
-* Lead a **competitive student robotics** team.
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:111827,100:0F172A&height=110&section=footer&fontSize=26&fontColor=38BDF8&desc=Thanks+for+stopping+by!&descSize=14&descColor=94A3B8" width="100%" alt="Footer Banner" />
-
-*Feel free to explore my repositories and star the projects you find useful ⭐*
-
-</div>
+**Embedded, Hardware & OS**  
+![Arduino](https://img.shields.io/badge/Arduino-0D1117?style=for-the-badge&logo=arduino&logoColor=818CF8)
+![ESP32](https://img.shields.io/badge/ESP32%20%7C%20ESP8266-0D1117?style=for-the-badge&logo=espressif&logoColor=818CF8)
+![Raspberry Pi](
