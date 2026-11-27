@@ -11,42 +11,11 @@
 
 **English**
 
-I’m a **Robotics & AI** student, **software & hardware engineer**, and **open‑source community leader**. I blend low‑level embedded development with real‑time 3D web simulations and secure Linux architectures. My work spans autonomous drones, edge‑AI security prototypes, and cloud‑connected IoT ecosystems.
+I’m a **Robotics & AI** student, **software & hardware engineer**, and **open‑source community leader**. I blend low‑level embedded development with real‑time 3D web simulations and secure Linux architectures.
 
 **Türkçe**
 
-Robotics ve Yapay Zeka öğrencisi, yazılım‑donanım mühendisi ve açık kaynak topluluğu lideriyim. Donanım geliştirmeyi gerçek‑zamanlı 3D web simülasyonları ve güvenli Linux mimarileriyle birleştiriyorum. Çalışmalarım otonom dronlar, kenar‑AI güvenlik prototipleri ve bulut‑bağlantılı IoT ekosistemlerini kapsıyor.
-
----
-
-## 💼 Experience / **Deneyim**
-
-| Period | Role | Organization |
-|---|---|---|
-| **2023 – Present** | **Co‑Founder & Lead Engineer** | [tuntalks.com](https://tuntalks.com) – cybersecurity & systems forum |
-| | • Built and moderate a technical community with >2 k members. |
-| | • Designed zero‑trust edge architectures and published security tutorials. |
-| **2022 – 2023** | **Embedded Systems Intern** | **Deneyap Technology Workshops** |
-| | • Completed a 3‑year intensive program covering 11 disciplines (Robotics, AI, IoT, Cybersecurity). |
-| | • Developed real‑time object‑detection firmware for Deneyap Kart 1A. |
-| **2021 – 2022** | **Full‑Stack Developer (Freelance)** | Various start‑ups |
-| | • Delivered web‑based FPV drone simulators using Three.js, Node.js & WebSockets. |
-| | • Integrated telemetry bridges between browsers and Arduino/ESP32 hardware. |
-
----
-
-## 🎓 Education / **Eğitim**
-
-- **B.Sc. Computer Engineering (expected 2027)** – **Trakya University** – specialization in Robotics & AI.
-- **Deneyap Technology Workshops** – 3‑year applied engineering program (2020‑2023).
-
----
-
-## 🏆 Awards & Certifications / **Ödüller & Sertifikalar**
-
-- **Google Cloud Professional Cloud Architect** (2023).
-- **Winner – Hackathon "AI‑Driven Smart Home"** (Deneyap, 2022).
-- **Certificate – Advanced Linux System Administration** – Linux Academy (2021).
+Robotics ve Yapay Zeka öğrencisi, yazılım‑donanım mühendisi ve açık kaynak topluluğu lideriyim. Donanım geliştirmeyi gerçek‑zamanlı 3D web simülasyonları ve güvenli Linux mimarileriyle birleştiriyorum.
 
 ---
 
@@ -82,7 +51,7 @@ Robotics ve Yapay Zeka öğrencisi, yazılım‑donanım mühendisi ve açık ka
 |---|---|---|
 | **Web‑Based FPV Drone Simulator** | 3D Web & Hardware | Real‑time flight physics, serial bridge to physical RC controller, built with Three.js, Node.js, WebSockets. |
 | **Zero‑Trust Home & Zero‑Incident AI** | Edge‑AI & Security | Autonomous anomaly‑detection on Deneyap Kart 1A, hardened Arch Linux edge nodes. |
-| **Real‑Time Object Detection (Arduino)** | Computer Vision | Low‑latency inference pipeline triggering hardware actions; open‑source repo: [realtimeobjectdetection‑arduino‑deneyapkart](https://github.com/huseyinfest/realtimeobjectdetection-arduino-deneyapkart). |
+| **Real‑Time Object Detection (Arduino)** | Computer Vision | Low‑latency inference pipeline triggering hardware actions; repo: [realtimeobjectdetection‑arduino‑deneyapkart](https://github.com/huseyinfest/realtimeobjectdetection-arduino-deneyapkart). |
 | **Smart Home IoT Ecosystem** | IoT Automation | Modular sensor network, MQTT‑based automation, web dashboard – repo: [akilliev](https://github.com/huseyinfest/akilliev). |
 | **RFID & Telegram Access Node** | Security & IoT | RFID gateway with live telemetry via Telegram Bot – repo: [deneyapkartrfidtelegram](https://github.com/huseyinfest/deneyapkartrfidtelegram). |
 
@@ -105,12 +74,8 @@ Robotics ve Yapay Zeka öğrencisi, yazılım‑donanım mühendisi ve açık ka
 
 <div align="center">
   <a href="https://huseyineren.tech"><img src="https://img.shields.io/badge/Portfolio-huseyineren.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
-  <a href="https://tuntalks.com"><img src="https://img.shields.io/badge/Forum-tuntalks.com-0D1117?style=for-the-badge&logo=discourse&logoColor=818CF8" alt="Forum"/></a>
   <a href="mailto:contact@huseyineren.tech"><img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/huseyineren-ai"><img src="https://img.shields.io/badge/LinkedIn-huseyineren-ai-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/huseyinfest"><img src="https://img.shields.io/badge/Twitter-@huseyinfest-0D1117?style=for-the-badge&logo=twitter&logoColor=38BDF8" alt="Twitter"/></a>
-  <a href="https://www.youtube.com/@huseyinfest"><img src="https://img.shields.io/badge/YouTube-@huseyinfest-0D1117?style=for-the-badge&logo=youtube&logoColor=818CF8" alt="YouTube"/></a>
-  <a href="https://linktr.ee/huseyinfest"><img src="https://img.shields.io/badge/Linktree-Links-0D1117?style=for-the-badge&logo=linktree&logoColor=38BDF8" alt="Linktree"/></a>
 </div>
 
 ---
